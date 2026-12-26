@@ -1,0 +1,15 @@
+#gear small{font-size:11px;white-space:nowrap}
+#guide{padding:25px 32px 30px;width:min(940px,94vw);max-height:90vh;background:linear-gradient(145deg,#172e48fa,#0a152cfc 70%);color:#f6f4eb;border:1px solid #f7d89985;border-radius:24px;box-shadow:0 24px 100px #07051880;scrollbar-color:#e4c280 #1a2842}
+#guide::backdrop{background:#050d247d;backdrop-filter:blur(7px)}
+.guideTop{display:flex;align-items:center;justify-content:space-between;padding-bottom:15px;border-bottom:1px solid #fff3}
+.guideTop small{font:12px 'Microsoft YaHei';color:#efd098}
+#guide h2{letter-spacing:.17em;margin:6px 0 0;font:26px SimSun,serif}
+#guide h3{font-size:16px;font-weight:600;margin:0 0 12px;color:#ffdb98}
+.guideBody{display:grid;grid-template-columns:repeat(3,1fr);gap:26px 19px;margin-top:22px}
+#guide p{font-size:13px;line-height:1.8;margin:6px 0;color:#e1e8f8}
+#guide kbd{border-radius:5px;font:600 12px 'Segoe UI','Microsoft YaHei';padding:2px 6px;background:#fff1;border:1px solid #ffffff35;color:#fff6db;white-space:nowrap}
+#festivalAccess #guideKey{background:#101c33ad;color:#ffecce}
+.fair #festivalAccess{right:237px}
+@media(max-width:1050px){.guideBody{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px),(pointer:coarse){#guideKey{display:none!important}.guideBody{grid-template-columns:1fr}}
+@media(min-width:1041px) and (max-width:1190px){.fair #fairInfo{top:76px}}

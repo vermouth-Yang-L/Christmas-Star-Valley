@@ -1,0 +1,27 @@
+<nav id="deck" aria-label="游戏操作">
+ <button id="miniMap" aria-label="打开全境地图"><span id="scope"></span><span id="localName"></span></button>
+ <div id="trip"><span id="direction">↑</span><span id="tripText"></span></div>
+ <div id="tools"><button id="lens" aria-label="切换视角"></button><button id="menu" aria-label="菜单"></button></div>
+ <div id="engineInfo"><b id="kph">0</b> km/h <span id="climb"></span><div><i id="energy"></i></div></div>
+ <div id="thumb" role="group" aria-label="移动摇杆"><div id="socket"><span></span><span></span><span></span><span></span><i id="puck"></i></div></div>
+ <div id="altitude"><button id="lift" aria-label="上升"></button><button id="sink" aria-label="下降"></button></div>
+ <div id="cluster">
+  <button id="primary"></button><button id="second"></button><button id="third"></button><button id="aux"></button>
+ </div>
+ <button id="task"></button>
+ <div id="floatbar"></div>
+ <div id="firstTip"><span>左侧摇杆移动</span><i></i><span>右侧滑动转向</span></div>
+</nav>
+<dialog id="guide" class="sheet">
+ <div class="cap"><h2>圣诞星谷</h2><span>操作说明</span><button id="closeGuide">返回</button></div>
+ <div class="scroll"><div class="manual">
+ <section><b>移动与视角</b><p>左手轻推摇杆慢走，推到外圈跑步。右手滑动画面环顾，双指开合调整第三人称距离。点右上相机图标切换视角。</p></section>
+ <section><b>驯鹿雪橇</b><p>前推加速，后拉刹车或倒车，左右转弯。长按冲刺，点起飞后按住上升或下降。依次穿过 25 个金环完成计时赛。</p></section>
+ <section><b>全境地图</b><p>点左上地图选择目的地。雪橇会自动领航、降落并带你步行到附近。推动摇杆即可接管。菜单里能查找雪橇、小屋和长椅。</p></section>
+ <section><b>城堡与游乐设施</b><p>下车后，靠近设施点右下金色键体验。沿红毯进入城堡，点礼盒或「找礼物」。集齐五个玩偶后可以合影。</p></section>
+ <section><b>雪地挑战</b><p>点装备图标换武器，点瞄准锁定瞄准姿势，按住攻击并滑动可边转向边连发。连续点两次跳跃可二段跳。收集雷达上的金色星礼。</p></section>
+ <section><b>星树与邮差</b><p>在星树旁长按聚光，松手绽放烟花。打开魔法册查看全部法术。邮差飞近金环时点投递，可切换四条航线。</p></section>
+ </div></div>
+</dialog>
+<dialog id="quick" class="sheet"><div class="cap"><h2 id="quickTitle"></h2><span id="quickSub"></span><button id="dismiss">返回</button></div><div class="scroll"><div id="choices"></div><div id="quickNote"></div></div></dialog>
+<dialog id="keepsake" class="sheet"><img id="memoryPhoto" alt="游戏纪念照"><div><h2>星谷留影</h2><p>长按图片保存，或点下方下载。</p><a id="downloadPhoto" download>下载照片</a><button id="returnPhoto">返回游戏</button></div></dialog>

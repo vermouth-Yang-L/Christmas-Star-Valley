@@ -1,0 +1,21 @@
+#festivalAccess #goMap{color:#fbe8bd;background:#13243ec9;border-color:#fbdea6a6}
+.fair #goMap,#modes,#hallTools,.hallzone #destinations,.hallzone #radar,.hallzone #castle,.hallzone #auroraGate,body[data-place=room] #auroraGate,body[data-place=wheel] #auroraGate,body[data-place=room] #goMap,body[data-place=wheel] #goMap{display:none!important}
+.hallzone #hallTools{display:flex!important;position:absolute;top:calc(3vh + 115px);left:2.55vw;flex-direction:column;gap:7px}
+#pedAction:disabled{opacity:.52}
+#labels span{position:fixed;padding:5px 12px;border:1px solid #fdd99f61;border-radius:12px;transform:translate(-50%,-100%);font-size:12px;white-space:nowrap;letter-spacing:.06em;background:#0f1b37b8;color:#ffedbf}
+#labels span:after{content:"";position:absolute;left:50%;bottom:-10px;width:5px;height:5px;transform:rotate(45deg);background:#ffdb88;box-shadow:0 0 8px #ffcd77}
+#chart{color:#fff2d6;background:linear-gradient(138deg,#172f49fa,#0b142afc);border-radius:24px;border:1px solid #f4dd9a90;width:min(94vw,990px);max-height:91vh;padding:23px 32px;scrollbar-color:#eac28d #10213a}
+#chart::backdrop{background:#02081992;backdrop-filter:blur(6px)}
+#chart h2{font:26px SimSun,serif;margin:5px 0 0;letter-spacing:.11em}
+#mapGrid{display:grid;grid-template-columns:1.06fr 1fr;align-items:center;gap:13px}
+#atlasMap{position:relative;height:auto;aspect-ratio:1;cursor:crosshair}
+#sites{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+#sites button{border-radius:7px;padding:0 12px;display:flex;justify-content:space-between;align-items:center;height:clamp(28px,5.2vh,39px);letter-spacing:.03em;font-size:13px}
+#sites button:hover,#sites button:focus-visible{border-color:#ffdc91;background:#354968}
+#sites small{margin:0;color:#f3d092;font:13px Georgia;letter-spacing:.03em}
+#mapGrid p{font-size:13px;line-height:1.4;color:#f3dbb3}
+#chart .guideTop small{margin:0}
+.fair #labels{display:none}.fair #festivalAccess{right:245px}
+#keyhelp{letter-spacing:.025em}
+@media(max-width:810px){#mapGrid{display:block}#atlasMap{max-height:32vh;width:auto;margin:auto}}
+@media(max-width:1150px){#festivalAccess{gap:4px}#festivalAccess button{padding:0 9px}}

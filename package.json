@@ -1,0 +1,19 @@
+{
+  "name": "christmas-star-valley",
+  "version": "1.0.0",
+  "description": "星河予你 · 圣诞星谷 | An explorable winter village built with Three.js and cannon-es",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "npm run build && node --test tests/*.test.cjs"
+  },
+  "dependencies": {
+    "three": "0.180.0",
+    "cannon-es": "0.20.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

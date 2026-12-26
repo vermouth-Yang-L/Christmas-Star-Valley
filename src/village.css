@@ -1,0 +1,42 @@
+#winter{display:none;position:fixed;inset:0;pointer-events:none;text-shadow:0 2px 7px #0009;background:linear-gradient(#040e2866,transparent 18%,transparent 70%,#08173078);color:#fff8e4;--rim:rgba(245,226,176,.45);--ink:#06152acc;--gold:#ffe1a0}
+.riding #winter{display:block}.riding header,.riding footer,.riding #eye,.riding #home,.riding #ski{display:none}
+#winter button{pointer-events:auto;touch-action:none;text-shadow:none;font-size:13px;background:#091a34ac;border-color:var(--rim);white-space:nowrap}
+#winter button:hover,#winter button.down,#winter button.active{background:#2b476aaa;color:#ffdfa2;border-color:#fff1b9}
+#pilotMenu,#drive,#badge,#meter,#radar,#race,#keyhelp{position:absolute}
+#badge{top:3vh;left:2.55vw;display:flex;align-items:center;gap:14px}
+#badge strong{letter-spacing:.23em;font:600 23px STSong,SimSun,serif}
+#badge span{display:block;letter-spacing:.18em;font-size:12px;color:#ffe8b9;margin-top:5px}
+#crest{width:45px;height:45px;border:1px solid var(--rim);border-radius:50%;display:grid;place-items:center;color:var(--gold)}
+#crest svg{height:40px;width:40px}
+#pilotMenu{top:max(15px,3vh);right:calc(2.2vw + 100px);display:flex;gap:6px}
+#race,#keyhelp{left:50%;transform:translateX(-50%);white-space:nowrap;letter-spacing:.095em;display:flex;align-items:center;justify-content:center}
+#race{top:max(15px,3vh);font-size:13px;gap:11px;border-radius:36px;padding:0 19px;height:43px;background:linear-gradient(110deg,#111c36aa,#0c163170);color:#ffe6a3;border:1px solid #f9e4b939;font-variant-numeric:tabular-nums}
+#clock{color:white}#clock:empty{display:none}#needle{display:inline-grid;place-items:center;font:24px Georgia;width:21px;height:21px;line-height:18px}
+#radar{bottom:4.2vh;right:2.7vw;text-align:center}
+#map{display:block;position:static;width:clamp(115px,17vh,170px);height:auto;filter:drop-shadow(0 5px 12px #08183150)}
+#best{color:#ffefcb;margin-top:6px;font-size:12px;letter-spacing:.06em;text-shadow:0 1px 6px black}#best:empty{display:none}
+#meter{bottom:5vh;left:3vw;min-width:174px}
+#digit{font:italic 16px Georgia;display:flex;align-items:baseline;gap:6px;color:var(--gold)}
+#digit b{color:white;font:italic 54px Georgia;letter-spacing:-.03em;line-height:1}#digit strong{color:#fff;font:italic 29px Georgia}#digit i{margin:0 6px;border-right:1px solid #fff9;height:20px;transform:rotate(16deg)}
+#fuel{width:100%;height:4px;background:#1326489e;margin:10px 0;transform:skewX(-20deg);box-shadow:0 2px 6px #142f5380}#fuel div{height:100%;background:linear-gradient(90deg,#ffe09a,#fff4d7);box-shadow:0 0 9px #ffca72}
+#state{font-size:13px;letter-spacing:.16em}
+#drive{bottom:calc(5vh + 34px);left:50%;transform:translateX(-50%);display:flex;gap:8px}
+#drive #reset{padding:0;font-size:23px}
+#drive #take{min-width:123px;background:linear-gradient(#fff2d1,#eabc77);color:#332014;font-weight:700;box-shadow:0 4px 17px #14244655}
+#drive #faster,#drive #rise,#drive #drop{display:none}
+#keyhelp{bottom:4.8vh;font-size:13px;text-shadow:0 1px 3px #071329,0 0 9px #071329}
+@media(max-width:1010px){#race{top:85px}#keyhelp{font-size:11px;letter-spacing:0}#meter{min-width:144px}#digit b{font-size:38px}}
+@media(max-width:759px),(pointer:coarse){
+#badge{top:15px;left:14px}#badge strong{font-size:16px}#badge span{font-size:10px}#crest,#keyhelp{display:none}
+#pilotMenu{top:12px;right:calc(2.2vw + 48px);gap:4px}#winter button{font-size:12px;padding:0 10px;height:44px;min-width:43px}
+#meter{top:116px;left:14px;bottom:auto;min-width:110px}#digit b{font-size:30px}#digit strong{font-size:18px}#digit{font-size:12px;gap:3px}
+#state,#best{font-size:10px}#fuel{margin:6px 0;height:3px}
+#radar{top:116px;right:10px;bottom:auto}#map{width:92px}
+#race{top:68px;font-size:11px;padding:0 12px;height:34px}
+.riding #msg{top:29%;font-size:11px;padding:7px 12px}
+#drive{bottom:5%;right:4%;left:auto;transform:none;display:grid;grid-template-columns:repeat(3,1fr);width:181px;gap:6px}
+#drive #faster,#drive #rise,#drive #drop{display:block}#drive #take{min-width:0;grid-column:2/4;grid-row:1}#drive #reset{grid-row:1}#drive #view{position:absolute;right:0;bottom:105px}#drive #unseat{position:absolute;left:0;bottom:105px}
+body:not(.riding) header{top:68px}body:not(.riding) #hud{right:12px}
+}
+@media(max-height:530px){#crest,#best,#region{display:none!important}#race{top:12px;left:42%;height:36px}#radar,#meter{top:70px}#map{width:72px}#drive #view{bottom:99px}.riding #msg{top:18%}}
+@media(max-width:600px) and (max-height:530px){#race{top:56px;left:50%}#radar,#meter{top:92px}}

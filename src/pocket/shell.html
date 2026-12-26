@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no,interactive-widget=resizes-visual">
+<meta name="theme-color" content="#091b32"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>圣诞星谷 · 横屏漫游</title>
+<style>
+html,body{background:#08162d;position:fixed;inset:0;overflow:hidden;margin:0;overscroll-behavior:none}
+#valley{position:absolute;top:0;left:0;border:0;transform-origin:0 0;color-scheme:dark;background:#08162d}
+#insets{position:absolute;pointer-events:none;visibility:hidden;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+#wait{position:absolute;inset:0;display:grid;place-items:center;color:#ffedcc;letter-spacing:4px;font:18px serif;pointer-events:none;background:#08162d}
+</style></head>
+<body><div id="insets"></div><iframe id="valley" title="圣诞星谷" allow="fullscreen; autoplay" allowfullscreen></iframe><div id="wait">雪橇正在整装…</div>
+<script>
+const frame=document.getElementById('valley')
+let loaded=false,wasPortrait
+function fit(){
+ const w=innerWidth,h=innerHeight,rot=w<h
+ const a=getComputedStyle(document.getElementById('insets')),edges=[a.paddingTop,a.paddingRight,a.paddingBottom,a.paddingLeft]
+ frame.style.width=Math.max(w,h)+'px';frame.style.height=Math.min(w,h)+'px'
+ frame.style.transform=rot?'translateX('+w+'px) rotate(90deg)':'none'
+ if(!loaded)return
+ const doc=frame.contentDocument
+ if(!doc)return
+ const root=doc.documentElement
+ ;['top','right','bottom','left'].forEach((k,i)=>root.style.setProperty('--safe-'+k,edges[(i+(rot?1:0))%4]))
+ if(wasPortrait!==rot){frame.contentWindow.dispatchEvent(new Event('viewturn'));wasPortrait=rot}
+}
+fit()
+addEventListener('resize',fit);addEventListener('orientationchange',()=>setTimeout(fit,220))
+frame.addEventListener('load',()=>{if(!frame.contentDocument?.getElementById('world'))return;loaded=true;fit();document.getElementById('wait').style.display='none'})
+window.goFull=async()=>{
+ if(document.fullscreenElement){try{screen.orientation?.unlock?.()}catch{}await document.exitFullscreen();return}
+ if(!document.documentElement.requestFullscreen)throw Error()
+ await document.documentElement.requestFullscreen()
+ try{await screen.orientation?.lock?.('landscape')}catch{}
+}
+frame.srcdoc=PAYLOAD
+</script></body></html>

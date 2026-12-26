@@ -1,0 +1,23 @@
+#walkPanel,#cabinTools,#destinations,.pedestrian #tour,.pedestrian #meter,.pedestrian #race,.pedestrian #drive,body.riding[data-place=wheel] #pad,body[data-place=wheel] #pedJump,body[data-place=wheel] #rest,body[data-place=wheel] #radar,body[data-place=room] #radar,body[data-place=room] #castle,body[data-place=wheel] #castle{display:none}
+.pedestrian #walkPanel{display:block}
+#onFoot,#guideLabel,#destinations,#cabinTools{position:absolute;align-items:center;gap:8px}
+#onFoot,#guideLabel{display:flex;left:50%;transform:translateX(-50%);white-space:nowrap}
+#guideLabel{top:max(15px,3vh);height:42px;border-radius:24px;padding:0 21px;background:#091832ab;border:1px solid #ffe7b950;color:#ffe5a1;letter-spacing:.1em}
+#onFoot{bottom:calc(5vh + 34px)}
+#destinations,#cabinTools{left:2.55vw;top:max(85px,12vh);flex-direction:column}
+body[data-place=foot] #destinations,body[data-place=room] #cabinTools{display:flex}
+#destinations button,#cabinTools button{min-width:103px}
+#winter #pedAction{background:linear-gradient(#fff2d1,#eabc77);color:#332014;min-width:115px;font-weight:600}
+@media(max-width:759px),(pointer:coarse){
+#guideLabel{top:65px;font-size:11px;height:34px}
+#onFoot{bottom:5vh;right:4%;transform:none;left:auto;width:177px;display:grid;grid-template-columns:1fr 1fr;gap:5px}
+#onFoot #pedAction{min-width:82px}
+#destinations,#cabinTools{top:115px;gap:5px}
+#destinations button,#cabinTools button{min-width:83px}
+#drive #unseat{width:91px}
+}
+@media(max-height:530px) and (min-width:640px){
+#guideLabel{top:12px}
+#destinations,#cabinTools{flex-direction:row;top:63px}
+#destinations button,#cabinTools button{min-width:0}
+}

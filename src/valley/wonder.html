@@ -1,0 +1,16 @@
+<div id="festivalAccess"><button id="goMap">地图 M</button><button id="auroraGate"><svg viewBox="0 0 24 24"><path d="M12 1Q12 11 22 12 12 13 12 23 11 13 2 12 11 11 12 1ZM19 2v5m-2.5-2.5h5"/></svg>极光乐园</button><button id="lockLook" aria-label="锁定鼠标">锁定鼠标</button><button id="guideKey">键位 H</button></div>
+<dialog id="chart"><div class="guideTop"><div><small>星 河 予 你　 /　全 境 导 览</small><h2>圣诞星谷</h2></div><button id="closeChart">继续漫游　×</button></div><div id="mapGrid"><canvas id="atlasMap" width="688" height="688"></canvas><div><p id="routing"></p><div id="sites"></div><p>WASD 随时接管　·　靠近后按 F 互动</p></div></div></dialog>
+<div id="cross"></div>
+<div id="wonder" hidden>
+ <div id="fairTitle"><span>星河予你</span><b id="zone">极光乐园</b></div>
+ <div id="exitbar"><button id="photoSave">拍照</button><button id="toSnow">结束互动 F</button></div>
+ <div id="fairInfo"></div><div id="round"><canvas width="310" height="310" id="scan"></canvas><b id="score"></b></div>
+ <div id="fairControls">
+ <div id="options"></div>
+ <div id="modes"><button data-tab="tree">星树魔法</button><button data-tab="show">六大秘术</button><button data-tab="park">游乐设施</button><button data-tab="quest">雪地挑战</button><button data-tab="gallery">星光相册</button></div>
+ <div id="fairTip"></div></div>
+ <div id="wishBox" hidden><form id="wishPaper"><b>写下你的圣诞心愿</b><input id="wishText" maxlength="28" placeholder="愿这个冬天……" autocomplete="off" required><button type="submit">放飞天灯</button><button id="noWish" type="button">取消</button></form></div>
+ <div id="viewer" hidden><img id="largePic"><button id="closePic">返回相册</button></div>
+ <input id="ownPics" hidden type="file" accept="image/jpeg,image/webp,image/png" multiple>
+ <div id="playStick"><div></div></div>
+</div>
